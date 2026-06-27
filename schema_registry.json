@@ -1,0 +1,434 @@
+{
+    "author_writes_book": {
+        "name": "author_writes_book",
+        "head_type": "Author",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_belongs_to_genre": {
+        "name": "book_belongs_to_genre",
+        "head_type": "Book",
+        "tail_type": "Genre",
+        "description": ""
+    },
+    "book_published_by_publisher": {
+        "name": "book_published_by_publisher",
+        "head_type": "Book",
+        "tail_type": "Publisher",
+        "description": ""
+    },
+    "book_has_edition": {
+        "name": "book_has_edition",
+        "head_type": "Book",
+        "tail_type": "Edition",
+        "description": ""
+    },
+    "book_referenced_in_review": {
+        "name": "book_referenced_in_review",
+        "head_type": "Book",
+        "tail_type": "Review",
+        "description": ""
+    },
+    "character_appears_in_book": {
+        "name": "character_appears_in_book",
+        "head_type": "Character",
+        "tail_type": "Book",
+        "description": "A fictional character is featured in a book"
+    },
+    "book_translated_by_translator": {
+        "name": "book_translated_by_translator",
+        "head_type": "Book",
+        "tail_type": "Translator",
+        "description": ""
+    },
+    "editor_edits_book": {
+        "name": "editor_edits_book",
+        "head_type": "Editor",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_adapted_from_book": {
+        "name": "book_adapted_from_book",
+        "head_type": "Book",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_preceded_by_book": {
+        "name": "book_preceded_by_book",
+        "head_type": "Book",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "publisher_has_imprint": {
+        "name": "publisher_has_imprint",
+        "head_type": "Publisher",
+        "tail_type": "Publishing Imprint",
+        "description": ""
+    },
+    "book_influenced_by_book": {
+        "name": "book_influenced_by_book",
+        "head_type": "Book",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_wins_award": {
+        "name": "book_wins_award",
+        "head_type": "Book",
+        "tail_type": "Award",
+        "description": ""
+    },
+    "illustrator_illustrates_book": {
+        "name": "illustrator_illustrates_book",
+        "head_type": "Illustrator",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_has_adaptation_film": {
+        "name": "book_has_adaptation_film",
+        "head_type": "Book",
+        "tail_type": "Film",
+        "description": ""
+    },
+    "book_has_language": {
+        "name": "book_has_language",
+        "head_type": "Book",
+        "tail_type": "Language",
+        "description": ""
+    },
+    "author_associated_with_literary_movement": {
+        "name": "author_associated_with_literary_movement",
+        "head_type": "Author",
+        "tail_type": "Literary Movement",
+        "description": ""
+    },
+    "book_set_in_fictional_universe": {
+        "name": "book_set_in_fictional_universe",
+        "head_type": "Book",
+        "tail_type": "Fictional Universe",
+        "description": ""
+    },
+    "book_belongs_to_series": {
+        "name": "book_belongs_to_series",
+        "head_type": "Book",
+        "tail_type": "Book Series",
+        "description": ""
+    },
+    "person_inspired_character": {
+        "name": "person_inspired_character",
+        "head_type": "Person",
+        "tail_type": "Fictional Character",
+        "description": ""
+    },
+    "character_portrayed_by_actor": {
+        "name": "character_portrayed_by_actor",
+        "head_type": "Fictional Character",
+        "tail_type": "Actor",
+        "description": ""
+    },
+    "author_draws_inspiration_from_mythology": {
+        "name": "author_draws_inspiration_from_mythology",
+        "head_type": "Author",
+        "tail_type": "Mythology",
+        "description": ""
+    },
+    "author_influences_author": {
+        "name": "author_influences_author",
+        "head_type": "Author",
+        "tail_type": "Author",
+        "description": ""
+    },
+    "book_has_sequel": {
+        "name": "book_has_sequel",
+        "head_type": "Book",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_set_in_location": {
+        "name": "book_set_in_location",
+        "head_type": "Book",
+        "tail_type": "Location",
+        "description": ""
+    },
+    "author_awarded_prize": {
+        "name": "author_awarded_prize",
+        "head_type": "Author",
+        "tail_type": "Award",
+        "description": ""
+    },
+    "book_has_literary_theme": {
+        "name": "book_has_literary_theme",
+        "head_type": "Book",
+        "tail_type": "Literary Theme",
+        "description": ""
+    },
+    "book_depicts_historical_event": {
+        "name": "book_depicts_historical_event",
+        "head_type": "Book",
+        "tail_type": "Historical Event",
+        "description": ""
+    },
+    "person_is_subject_of_book": {
+        "name": "person_is_subject_of_book",
+        "head_type": "Person",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "actor_inspired_by_character": {
+        "name": "actor_inspired_by_character",
+        "head_type": "Actor",
+        "tail_type": "Fictional Character",
+        "description": ""
+    },
+    "university_houses_library": {
+        "name": "university_houses_library",
+        "head_type": "University",
+        "tail_type": "Library",
+        "description": ""
+    },
+    "university_affiliated_author": {
+        "name": "university_affiliated_author",
+        "head_type": "University",
+        "tail_type": "Author",
+        "description": ""
+    },
+    "author_educated_at_educational_institution": {
+        "name": "author_educated_at_educational_institution",
+        "head_type": "Author",
+        "tail_type": "Educational Institution",
+        "description": ""
+    },
+    "book_has_adaptation_opera": {
+        "name": "book_has_adaptation_opera",
+        "head_type": "Book",
+        "tail_type": "Opera",
+        "description": ""
+    },
+    "book_has_adaptation_ballet": {
+        "name": "book_has_adaptation_ballet",
+        "head_type": "Book",
+        "tail_type": "Ballet",
+        "description": ""
+    },
+    "book_has_adaptation_musical": {
+        "name": "book_has_adaptation_musical",
+        "head_type": "Book",
+        "tail_type": "Musical",
+        "description": ""
+    },
+    "book_has_publication_date": {
+        "name": "book_has_publication_date",
+        "head_type": "Book",
+        "tail_type": "Year",
+        "description": ""
+    },
+    "book_explores_concept": {
+        "name": "book_explores_concept",
+        "head_type": "Book",
+        "tail_type": "Concept",
+        "description": ""
+    },
+    "book_has_mythological_figure": {
+        "name": "book_has_mythological_figure",
+        "head_type": "Book",
+        "tail_type": "Mythological Figure",
+        "description": ""
+    },
+    "book_has_literary_technique": {
+        "name": "book_has_literary_technique",
+        "head_type": "Book",
+        "tail_type": "Literary Technique",
+        "description": ""
+    },
+    "person_corresponded_with_author": {
+        "name": "person_corresponded_with_author",
+        "head_type": "Person",
+        "tail_type": "Author",
+        "description": ""
+    },
+    "author_references_historical_figure": {
+        "name": "author_references_historical_figure",
+        "head_type": "Author",
+        "tail_type": "Historical Figure",
+        "description": ""
+    },
+    "film_has_genre": {
+        "name": "film_has_genre",
+        "head_type": "Film",
+        "tail_type": "Genre",
+        "description": ""
+    },
+    "author_associated_with_city": {
+        "name": "author_associated_with_city",
+        "head_type": "Author",
+        "tail_type": "City",
+        "description": ""
+    },
+    "character_appears_in_film": {
+        "name": "character_appears_in_film",
+        "head_type": "Fictional Character",
+        "tail_type": "Film",
+        "description": ""
+    },
+    "person_associated_with_city": {
+        "name": "person_associated_with_city",
+        "head_type": "Person",
+        "tail_type": "City",
+        "description": ""
+    },
+    "person_parent_of_author": {
+        "name": "person_parent_of_author",
+        "head_type": "Person",
+        "tail_type": "Author",
+        "description": ""
+    },
+    "historical_event_inspires_novel": {
+        "name": "historical_event_inspires_novel",
+        "head_type": "Historical Event",
+        "tail_type": "Novel",
+        "description": ""
+    },
+    "play_based_on_novel": {
+        "name": "play_based_on_novel",
+        "head_type": "Play",
+        "tail_type": "Novel",
+        "description": ""
+    },
+    "director_directs_television_series": {
+        "name": "director_directs_television_series",
+        "head_type": "Director",
+        "tail_type": "Television Series",
+        "description": ""
+    },
+    "tv_series_has_composer": {
+        "name": "tv_series_has_composer",
+        "head_type": "Television Series",
+        "tail_type": "Composer",
+        "description": ""
+    },
+    "tv_series_has_starring_actor": {
+        "name": "tv_series_has_starring_actor",
+        "head_type": "Television Series",
+        "tail_type": "Actor",
+        "description": ""
+    },
+    "tv_series_has_production_company": {
+        "name": "tv_series_has_production_company",
+        "head_type": "Television Series",
+        "tail_type": "Broadcasting Company",
+        "description": ""
+    },
+    "character_inspired_tv_series": {
+        "name": "character_inspired_tv_series",
+        "head_type": "Fictional Character",
+        "tail_type": "Television Series",
+        "description": ""
+    },
+    "composer_wins_award": {
+        "name": "composer_wins_award",
+        "head_type": "Composer",
+        "tail_type": "Award",
+        "description": ""
+    },
+    "actor_narrates_audiobook": {
+        "name": "actor_narrates_audiobook",
+        "head_type": "Actor",
+        "tail_type": "Audiobook",
+        "description": ""
+    },
+    "production_company_adapts_book": {
+        "name": "production_company_adapts_book",
+        "head_type": "Film Production Company",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_contains_short_story": {
+        "name": "book_contains_short_story",
+        "head_type": "Book",
+        "tail_type": "Short Story",
+        "description": ""
+    },
+    "book_adapted_to_medium": {
+        "name": "book_adapted_to_medium",
+        "head_type": "Book",
+        "tail_type": "Radio series",
+        "description": ""
+    },
+    "character_adapted_in_play": {
+        "name": "character_adapted_in_play",
+        "head_type": "Fictional Character",
+        "tail_type": "Play",
+        "description": ""
+    },
+    "play_premiered_in_city": {
+        "name": "play_premiered_in_city",
+        "head_type": "Play",
+        "tail_type": "City",
+        "description": ""
+    },
+    "author_writes_play": {
+        "name": "author_writes_play",
+        "head_type": "Author",
+        "tail_type": "Play",
+        "description": ""
+    },
+    "producer_creates_program": {
+        "name": "producer_creates_program",
+        "head_type": "Production Company",
+        "tail_type": "Documentary Series",
+        "description": ""
+    },
+    "network_airs_show": {
+        "name": "network_airs_show",
+        "head_type": "Television Network",
+        "tail_type": "Television Show",
+        "description": ""
+    },
+    "actor_adapted_from_book": {
+        "name": "actor_adapted_from_book",
+        "head_type": "Actor",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_has_adaptation_television_series": {
+        "name": "book_has_adaptation_television_series",
+        "head_type": "Book",
+        "tail_type": "Television Series",
+        "description": ""
+    },
+    "tv_series_has_creator": {
+        "name": "tv_series_has_creator",
+        "head_type": "Television Series",
+        "tail_type": "Person",
+        "description": ""
+    },
+    "tv_series_has_original_language": {
+        "name": "tv_series_has_original_language",
+        "head_type": "Television Series",
+        "tail_type": "Language",
+        "description": ""
+    },
+    "tv_series_has_genre": {
+        "name": "tv_series_has_genre",
+        "head_type": "Television Series",
+        "tail_type": "Genre",
+        "description": ""
+    },
+    "author_has_genre": {
+        "name": "author_has_genre",
+        "head_type": "Author",
+        "tail_type": "Genre",
+        "description": ""
+    },
+    "company_owns_copyright": {
+        "name": "company_owns_copyright",
+        "head_type": "Company",
+        "tail_type": "Book",
+        "description": ""
+    },
+    "book_set_in_historical_region": {
+        "name": "book_set_in_historical_region",
+        "head_type": "Book",
+        "tail_type": "Historical Region",
+        "description": ""
+    }
+}

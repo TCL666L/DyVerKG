@@ -1,0 +1,24 @@
+# 您的原有依赖
+httpx==0.27.0
+langchain-community==0.2.7
+openai==1.42.0
+openpyxl==3.1.5
+pandas==2.2.2
+pathlib==1.0.1
+pydantic==2.7.1
+python-dotenv==1.0.1
+SPARQLWrapper==2.0.0
+tenacity==8.5.0
+tqdm==4.66.4
+typing_extensions==4.11.0
+ujson==5.10.0
+urllib3==2.2.1
+
+# ========== 新增的本地 LLM 依赖 ==========
+# PyTorch (用于 GPU 计算) - 请根据您的 CUDA 版本自行安装或确认已安装
+# torch==2.x.x
+
+# Hugging Face Transformers 和 ModelScope (用于本地模型加载和推理)
+transformers>=4.40.0
+accelerate>=0.30.0
+modelscope>=1.32.0

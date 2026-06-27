@@ -1,0 +1,4 @@
+{
+  "system_message": "You are a strict JSON generator. Output only valid JSON data. Do not use Markdown formatting (no ```json). Do not add any introductory text.",
+  "user_message": "Generate {N} pairs ({entity1}, {entity2}) with relation \"{relation}\". Output the result in strictly valid JSON format where 'relation_i' is the key for the i-th pair, 'entity1' is key for {entity1} and 'entity2' is key for {entity2}."
+}
